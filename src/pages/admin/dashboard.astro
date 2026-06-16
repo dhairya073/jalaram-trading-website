@@ -1,0 +1,117 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+
+const inquiries = [
+  { id: 1042, name: 'Rohit Sharma',     company: 'Sharma Atta Mills',  email: 'rohit@sharmaatta.in',  product: 'Wheat (Sharbati)', qty: '20 MT / month', status: 'new',     date: '2026-06-12' },
+  { id: 1041, name: 'Kavita Iyer',      company: 'Iyer Exports LLP',   email: 'kavita@iyerexports.com', product: 'Basmati 1121',  qty: '2 containers',   status: 'read',    date: '2026-06-11' },
+  { id: 1040, name: 'Mohammed Faisal',  company: 'Faisal Rice Traders',email: 'faisal@frtraders.com', product: 'Sona Masoori',  qty: '50 MT',         status: 'replied', date: '2026-06-10' },
+  { id: 1039, name: 'Priya Desai',      company: 'Desai Foods',        email: 'priya@desaifoods.com',  product: 'Wheat (Lokwan)',  qty: '5 MT',          status: 'replied', date: '2026-06-09' },
+  { id: 1038, name: 'Anil Bhatt',       company: 'Bhatt Trading',      email: 'anil@bhattrading.com',  product: 'Basmati 1509',   qty: '10 MT',         status: 'archived',date: '2026-06-04' },
+  { id: 1037, name: 'Neha Joshi',       company: 'Joshi Provisions',   email: 'neha@joshipro.com',     product: 'Multiple',       qty: '—',             status: 'new',     date: '2026-06-03' },
+  { id: 1036, name: 'Sanjay Kulkarni',  company: 'Kulkarni Mills',     email: 'sanjay@kmills.in',      product: 'Wheat (HD-2967)',qty: '100 MT',        status: 'replied', date: '2026-05-30' },
+];
+---
+<Base
+  title="Admin Dashboard — Jalaram Trading"
+  description="Admin dashboard for Jalaram Trading (demo)."
+  pageClass="dashboard-page"
+>
+  <div class="dashboard">
+    <aside class="dash-side">
+      <div class="dash-side__brand">
+        <a href="/" class="brand">
+          <span class="brand__mark" aria-hidden="true">🌾</span>
+          <span class="brand__name">Jalaram<em>&nbsp;Admin</em></span>
+        </a>
+      </div>
+      <nav class="dash-side__nav" aria-label="Admin">
+        <a href="/admin/dashboard/" class="is-active">📊 Dashboard</a>
+        <a href="/admin/dashboard/#inquiries">📥 Inquiries</a>
+        <a href="/admin/dashboard/#products">📦 Products</a>
+        <a href="/admin/dashboard/#rates">💹 Daily rates</a>
+        <a href="/admin/dashboard/#audit">🛡️ Audit log</a>
+        <a href="/">↩ Back to site</a>
+      </nav>
+      <div class="dash-side__foot">
+        <div>Signed in as</div>
+        <div style="color: var(--ink-on-dark); font-weight: 600; margin: 4px 0;">demo@jalaram</div>
+        <a href="/admin/" style="color: #f3a7a7;">Log out</a>
+      </div>
+    </aside>
+
+    <main class="dash-main">
+      <div class="dash-head">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back. Here’s what’s happening this week.</p>
+        </div>
+        <div>
+          <a href="/" class="btn btn-outline">View public site</a>
+        </div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat">
+          <div class="lbl">New inquiries</div>
+          <div class="val">12</div>
+        </div>
+        <div class="dash-stat">
+          <div class="lbl">Total this month</div>
+          <div class="val">48</div>
+        </div>
+        <div class="dash-stat">
+          <div class="lbl">Active clients</div>
+          <div class="val">614</div>
+        </div>
+        <div class="dash-stat">
+          <div class="lbl">Dispatched this week</div>
+          <div class="val alt">1,240 MT</div>
+        </div>
+      </div>
+
+      <h2 class="section-title" id="inquiries" style="margin-top: 8px; margin-bottom: 14px; font-family: var(--font-display); font-size: 1.4rem;">Recent inquiries</h2>
+      <div class="dash-table">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Company</th>
+              <th>Product</th>
+              <th>Quantity</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            {inquiries.map((i) => (
+              <tr>
+                <td style="color: var(--ink-3);">#{i.id}</td>
+                <td><strong>{i.name}</strong><br/><span style="color: var(--ink-3); font-size: 0.82rem;">{i.email}</span></td>
+                <td>{i.company}</td>
+                <td>{i.product}</td>
+                <td>{i.qty}</td>
+                <td style="color: var(--ink-3);">{i.date}</td>
+                <td><span class={`badge badge--${i.status}`}>{i.status}</span></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="dash-info">
+        <strong>Static demo:</strong> this is a preview of the admin UI only. The full admin
+        panel (with login authentication, database-backed inquiry management, and audit logging)
+        is part of the legacy Express + SQLite backend and is not included in this Astro
+        marketing-site build. To re-enable the full admin, restore the previous server.js
+        stack or rebuild admin as an Astro SSR route with a separate backend.
+      </div>
+
+      <div style="margin-top: 40px; display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="/admin/" class="btn btn-outline">← Back to login</a>
+        <a href="/products/" class="btn btn-primary">Manage products (static)</a>
+      </div>
+    </main>
+  </div>
+</Base>

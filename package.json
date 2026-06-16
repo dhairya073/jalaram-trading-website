@@ -1,0 +1,22 @@
+{
+  "name": "jalaram-trading",
+  "type": "module",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Jalaram Trading — Premium wholesale rice and wheat supplier, Gujarat, India",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.14.0",
+    "shiki": "^4.2.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.9",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,135 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/pages.css';
+---
+<Base
+  title="Contact — Jalaram Trading Co. | APMC Anjar, Kutch"
+  description="Get in touch with Jalaram Trading Co.: office at APMC Market Yard, Anjar, Kutch, Gujarat. Phone, email, and a quote request form for wholesale rice and wheat."
+>
+  <section class="pagehero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>›</span> <span>Contact</span></div>
+      <span class="eyebrow">Get in touch</span>
+      <h1>Let's talk <span class="accent">trade</span>.</h1>
+      <p>Call us, email us, or fill in the form. We respond to every inquiry within one business day.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-page__grid">
+      <div class="reveal" data-delay="1">
+        <span class="eyebrow">Reach us</span>
+        <h2>Office, phone, and <span class="accent">email</span>.</h2>
+        <span class="divider"></span>
+
+        <div class="contact__details">
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>Head office &amp; godown</h4>
+              <p>Jalaram Trading Co.<br/>Shop 73, APMC Market Yard<br/>Anjar, Kutch, Gujarat — 370 110<br/>India</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+919***010213">+91 82009 10213</a></p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@jalaramtrading.com">info@jalaramtrading.com</a><br/><a href="mailto:sales@jalaramtrading.com">sales@jalaramtrading.com</a></p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">🕒</div>
+            <div>
+              <h4>Working hours</h4>
+              <p>Monday – Saturday: 9:00 AM – 7:00 PM IST<br/>Sunday: Closed (APMC holidays observed)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-card__map">
+            <div class="map-card__pin">📍 Anjar, Kutch, Gujarat</div>
+          </div>
+          <div class="map-card__body">
+            We are located inside the APMC Market Yard in Anjar, Kutch — well connected by the
+            Anjar–Bhuj and Anjar–Gandhidham state highways, and within easy reach of Mundra Port
+            and the Adani logistic corridor. Visitor parking is available at the main gate.
+          </div>
+        </div>
+      </div>
+
+      <form
+        class="contact__form reveal"
+        data-delay="2"
+        action="https://formsubmit.co/info@jalaramtrading.com"
+        method="POST"
+      >
+        <h3>Request a quote</h3>
+        <p>Tell us commodity, variety, quantity and delivery city. We'll get back with dispatch timelines within one business day.</p>
+
+        <div class="form-success" role="status">
+          ✅ Thanks — your inquiry has been queued. We'll be in touch shortly.
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="c-name">Full name</label>
+            <input id="c-name" name="name" type="text" required placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="c-company">Company / shop</label>
+            <input id="c-company" name="company" type="text" placeholder="Your business name" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="c-phone">Phone</label>
+            <input id="c-phone" name="phone" type="tel" placeholder="+91 00000 00000" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-product">Commodity &amp; variety</label>
+          <select id="c-product" name="product">
+            <option value="">Select…</option>
+            <option>Wheat (Sharbati)</option>
+            <option>Wheat (Lokwan)</option>
+            <option>Wheat (HD-2967 / Durum)</option>
+            <option>Rice (Basmati 1121)</option>
+            <option>Rice (Basmati 1509)</option>
+            <option>Rice (Sona Masoori)</option>
+            <option>Rice (IR-64 / Ponni / Parboiled)</option>
+            <option>Multiple commodities</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-qty">Approximate quantity</label>
+          <input id="c-qty" name="quantity" type="text" placeholder="e.g. 25 metric tons / month" />
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" rows="4" placeholder="Tell us about your requirement, delivery city, payment terms…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Send inquiry
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note">
+          We respect your privacy. Your details are used only to respond to your inquiry.
+        </p>
+      </form>
+    </div>
+  </section>
+</Base>

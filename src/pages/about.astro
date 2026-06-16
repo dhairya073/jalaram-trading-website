@@ -1,0 +1,176 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/pages.css';
+---
+<Base
+  title="About — Jalaram Trading Co. | Wholesale Grain Traders, APMC Anjar"
+  description="A wholesale rice and wheat trading desk at APMC Anjar, Kutch. Sourcing from mandis across India, supplying retailers, millers, processors and exporters pan-India."
+>
+  <section class="pagehero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>›</span> <span>About</span></div>
+      <span class="eyebrow">Our story</span>
+      <h1>Three decades at the <span class="accent">APMC yard</span>.</h1>
+      <p>From a single shop at the Anjar APMC to a 50,000-MT annual trade book — built one truckload at a time.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about__grid">
+      <div class="about__visual reveal">
+        <svg viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="bag2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3e3b3"/>
+              <stop offset="1" stop-color="#d8b76a"/>
+            </linearGradient>
+          </defs>
+          <!-- APMC shop signage -->
+          <rect x="40" y="40" width="240" height="60" fill="#16331b" rx="6"/>
+          <text x="160" y="80" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="700" fill="#faf6ef">JALARAM</text>
+          <text x="160" y="120" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" letter-spacing="0.18em" fill="#d4a017">SHOP 73 · APMC ANJAR</text>
+
+          <!-- ledger / commodity board -->
+          <rect x="40" y="150" width="240" height="120" fill="#fff" stroke="#16331b" stroke-width="1.5" rx="4"/>
+          <line x1="40" y1="180" x2="280" y2="180" stroke="#16331b" stroke-width="0.6"/>
+          <text x="55" y="173" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#16331b">WHAT WE TRADE</text>
+          <g font-family="Inter, sans-serif" font-size="8" fill="#3a3a36">
+            <text x="55" y="198">SHARBATI WHEAT</text>
+            <text x="240" y="198" text-anchor="end" font-weight="600">Premium</text>
+            <text x="55" y="216">LOKWAN WHEAT</text>
+            <text x="240" y="216" text-anchor="end" font-weight="600">Standard</text>
+            <text x="55" y="234">1121 BASMATI</text>
+            <text x="240" y="234" text-anchor="end" font-weight="600">Aged</text>
+            <text x="55" y="252">SONA MASOORI</text>
+            <text x="240" y="252" text-anchor="end" font-weight="600">Premium</text>
+            <text x="55" y="270">IR-64 PARBOILED</text>
+            <text x="240" y="270" text-anchor="end" font-weight="600">Bulk</text>
+          </g>
+
+          <!-- weighing scale at bottom -->
+          <rect x="30" y="320" width="260" height="6" fill="#3a3a36"/>
+          <rect x="40" y="326" width="20" height="20" fill="#3a3a36"/>
+          <rect x="260" y="326" width="20" height="20" fill="#3a3a36"/>
+          <line x1="160" y1="320" x2="160" y2="290" stroke="#3a3a36" stroke-width="1.5"/>
+          <rect x="140" y="290" width="40" height="20" fill="#16331b" rx="2"/>
+          <circle cx="160" cy="300" r="6" fill="#faf6ef" stroke="#d4a017" stroke-width="1"/>
+          <text x="160" y="303" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" font-weight="700" fill="#16331b">50</text>
+          <!-- some grain spills -->
+          <g fill="#b8851a">
+            <ellipse cx="80"  cy="370" rx="3" ry="2"/>
+            <ellipse cx="100" cy="378" rx="2.5" ry="1.5"/>
+            <ellipse cx="220" cy="370" rx="3" ry="2"/>
+            <ellipse cx="240" cy="378" rx="2.5" ry="1.5"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="reveal" data-delay="2">
+        <span class="eyebrow">Who we are</span>
+        <h2>A wholesale grain desk, <span class="accent">built at the yard</span>.</h2>
+        <span class="divider"></span>
+        <p style="margin-bottom: 16px;">
+          Jalaram Trading Co. is a wholesale rice and wheat trading firm operating
+          from Shop 73 at the APMC Market Yard, Anjar, Kutch, Gujarat. For three
+          decades we have been buying grain in truckload quantities at the yard,
+          grading it on the way in, and dispatching it to retailers, flour mills,
+          food processors and exporters across India. The desk is led by Amit Thacker.
+        </p>
+        <p style="margin-bottom: 16px;">
+          We don't mill, polish, or repackage. The skill in our business is lot
+          selection — picking the right truckload at the right mandi, at the right
+          moment, and moving it to a buyer who'll pay for that grade.
+        </p>
+        <p>
+          Today, our team of 40+ works across sourcing, grading, dispatch and
+          accounts. We are licensed traders at seven APMC yards across Gujarat and
+          neighbouring states, and source directly from farmers and commission
+          agents in the basmati belt of Punjab and Haryana, the wheat belt of
+          Madhya Pradesh, and the local Gujarat mandis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our values</span>
+        <h2>What we <span class="accent">stand for</span>.</h2>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature reveal" data-delay="1">
+          <div class="feature__icon" aria-hidden="true">🤝</div>
+          <h3>Fair dealing</h3>
+          <p>We pay farmers within 48 hours of purchase and weigh on certified scales. No deductions, no games.</p>
+        </div>
+        <div class="feature reveal" data-delay="2">
+          <div class="feature__icon" aria-hidden="true">📏</div>
+          <h3>Honest weights &amp; measures</h3>
+          <p>Every consignment is weighed on a government-certified electronic weighbridge with printed weight slips.</p>
+        </div>
+        <div class="feature reveal" data-delay="3">
+          <div class="feature__icon" aria-hidden="true">🔍</div>
+          <h3>Grading on intake</h3>
+          <p>Every lot is visually graded, moisture-tested and lab-checked for foreign matter and broken %. Reference sample retained for 90 days.</p>
+        </div>
+        <div class="feature reveal" data-delay="1">
+          <div class="feature__icon" aria-hidden="true">⏱️</div>
+          <h3>On-time dispatch</h3>
+          <p>98.6% on-time dispatch across road and rail freight for the last 3 years running.</p>
+        </div>
+        <div class="feature reveal" data-delay="2">
+          <div class="feature__icon" aria-hidden="true">💬</div>
+          <h3>Transparent communication</h3>
+          <p>Daily mandi updates shared via WhatsApp groups with all active buyers. No hidden charges.</p>
+        </div>
+        <div class="feature reveal" data-delay="3">
+          <div class="feature__icon" aria-hidden="true">🌱</div>
+          <h3>Long-term thinking</h3>
+          <p>We don't chase one-off margins. We grow when our farmers and buyers grow. That's the only model that works in grain trade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our journey</span>
+        <h2>From one shop to <span class="accent">pan-India trade</span>.</h2>
+      </div>
+
+      <div class="process">
+        <div class="step reveal" data-delay="1">
+          <h3>1995</h3>
+          <p>Founded at the APMC Anjar with a single shop, one weighing scale, and a focus on honest trade.</p>
+        </div>
+        <div class="step reveal" data-delay="2">
+          <h3>2003</h3>
+          <p>Began inter-state wheat procurement across Gujarat and Madhya Pradesh. Added the first small truck fleet.</p>
+        </div>
+        <div class="step reveal" data-delay="3">
+          <h3>2012</h3>
+          <p>Crossed 25,000 MT in annual volume. Started multi-variety Basmati trading for export-oriented buyers.</p>
+        </div>
+        <div class="step reveal" data-delay="4">
+          <h3>2024</h3>
+          <p>50,000+ MT annual volume, 600+ active buyers, presence in 15+ states, FSSAI &amp; GST registered, licensed at 7 APMC yards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Want to work with us?</h2>
+      <p>Whether you're a farmer, retailer, miller, processor or exporter — we'd love to talk.</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="/contact/" class="btn btn-primary">Get in touch</a>
+        <a href="/products/" class="btn btn-outline">See what we trade</a>
+      </div>
+    </div>
+  </section>
+</Base>

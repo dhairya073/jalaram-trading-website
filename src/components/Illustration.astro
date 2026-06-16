@@ -1,0 +1,126 @@
+---
+// Stylized APMC trading-yard scene (no AI-generated imagery).
+// A shop front, a commodity board, a stack of PP bags on a plank floor, a truck at the gate, and the sun over a flat horizon.
+---
+<svg viewBox="0 0 400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="APMC trading yard with shop, commodity board, stacked grain bags and a truck at the gate">
+  <defs>
+    <linearGradient id="paper2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7ecc6"/>
+      <stop offset="1" stop-color="#e9d99a"/>
+    </linearGradient>
+    <linearGradient id="bag3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e3b3"/>
+      <stop offset="1" stop-color="#d8b76a"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3ead4"/>
+      <stop offset="1" stop-color="#f7ecc6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect x="0" y="0" width="400" height="280" fill="url(#paper2)"/>
+  <rect x="0" y="0" width="400" height="280" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="320" cy="80" r="36" fill="#d4a017" opacity="0.6"/>
+  <circle cx="320" cy="80" r="22" fill="#e2b73c" opacity="0.9"/>
+
+  <!-- Distant APMC shop front -->
+  <g>
+    <!-- shop wall -->
+    <rect x="40" y="130" width="180" height="150" fill="#fff" stroke="#16331b" stroke-width="2"/>
+    <!-- shop roof / lintel sign -->
+    <rect x="30" y="115" width="200" height="20" fill="#16331b"/>
+    <text x="130" y="129" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="11" font-weight="700" fill="#faf6ef" letter-spacing="0.06em">JALARAM TRADING</text>
+    <!-- shop doorway -->
+    <rect x="60" y="195" width="50" height="85" fill="#16331b"/>
+    <rect x="60" y="195" width="50" height="85" fill="none" stroke="#0e2415" stroke-width="1"/>
+    <circle cx="103" cy="240" r="1.5" fill="#d4a017"/>
+    <!-- commodity board (chalkboard) -->
+    <rect x="125" y="155" width="80" height="80" fill="#16331b" stroke="#0e2415" stroke-width="1"/>
+    <text x="165" y="170" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" font-weight="700" fill="#d4a017" letter-spacing="0.1em">WE TRADE</text>
+    <g font-family="Inter, sans-serif" font-size="5" fill="#faf6ef">
+      <text x="130" y="184">SHARBATI</text>
+      <text x="200" y="184" text-anchor="end" font-weight="700">✓</text>
+      <text x="130" y="194">LOKWAN</text>
+      <text x="200" y="194" text-anchor="end" font-weight="700">✓</text>
+      <text x="130" y="204">1121 BASM.</text>
+      <text x="200" y="204" text-anchor="end" font-weight="700">✓</text>
+      <text x="130" y="214">SONA M.</text>
+      <text x="200" y="214" text-anchor="end" font-weight="700">✓</text>
+      <text x="130" y="224">IR-64 P.</text>
+      <text x="200" y="224" text-anchor="end" font-weight="700">✓</text>
+    </g>
+    <!-- window next to commodity board -->
+    <rect x="125" y="240" width="35" height="40" fill="#faf6ef" stroke="#16331b" stroke-width="0.6"/>
+    <line x1="142.5" y1="240" x2="142.5" y2="280" stroke="#16331b" stroke-width="0.6"/>
+    <line x1="125" y1="260" x2="160" y2="260" stroke="#16331b" stroke-width="0.6"/>
+  </g>
+
+  <!-- Truck at the gate (right side) -->
+  <g>
+    <!-- cab -->
+    <rect x="290" y="195" width="40" height="50" fill="#225a2c" stroke="#16331b" stroke-width="1.2" rx="2"/>
+    <rect x="296" y="202" width="28" height="20" fill="#faf6ef" stroke="#16331b" stroke-width="0.6"/>
+    <!-- cargo bed -->
+    <rect x="330" y="180" width="55" height="65" fill="#d8b76a" stroke="#a8740f" stroke-width="1.2"/>
+    <!-- tarpaulin ribs -->
+    <line x1="335" y1="190" x2="380" y2="190" stroke="#a8740f" stroke-width="0.6"/>
+    <line x1="335" y1="200" x2="380" y2="200" stroke="#a8740f" stroke-width="0.6"/>
+    <line x1="335" y1="210" x2="380" y2="210" stroke="#a8740f" stroke-width="0.6"/>
+    <line x1="335" y1="220" x2="380" y2="220" stroke="#a8740f" stroke-width="0.6"/>
+    <line x1="335" y1="230" x2="380" y2="230" stroke="#a8740f" stroke-width="0.6"/>
+    <!-- wheels -->
+    <circle cx="305" cy="252" r="9" fill="#16331b"/>
+    <circle cx="305" cy="252" r="3" fill="#d4a017"/>
+    <circle cx="360" cy="252" r="9" fill="#16331b"/>
+    <circle cx="360" cy="252" r="3" fill="#d4a017"/>
+  </g>
+
+  <!-- Stacked grain bags in front of the shop -->
+  <g stroke="#a8740f" stroke-width="1.2">
+    <!-- bottom row -->
+    <rect x="60"  y="295" width="60" height="45" rx="4" fill="url(#bag3)"/>
+    <rect x="125" y="295" width="60" height="45" rx="4" fill="url(#bag3)"/>
+    <rect x="190" y="295" width="60" height="45" rx="4" fill="url(#bag3)"/>
+    <!-- middle row -->
+    <rect x="90"  y="250" width="60" height="45" rx="4" fill="url(#bag3)"/>
+    <rect x="155" y="250" width="60" height="45" rx="4" fill="url(#bag3)"/>
+    <!-- top bag -->
+    <rect x="125" y="205" width="60" height="45" rx="4" fill="url(#bag3)"/>
+  </g>
+  <!-- top bag label -->
+  <rect x="135" y="216" width="40" height="22" fill="#fff" stroke="#16331b" stroke-width="0.6" rx="1.5"/>
+  <text x="155" y="226" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="6" font-weight="700" fill="#16331b">JALARAM</text>
+  <text x="155" y="234" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#225a2c">50 KG · WHEAT</text>
+
+  <!-- Plank floor / APMC yard line -->
+  <rect x="0" y="340" width="400" height="6" fill="#3a3a36"/>
+  <g stroke="#5a5a55" stroke-width="0.5" opacity="0.6">
+    <line x1="20" y1="340" x2="14" y2="346"/>
+    <line x1="80" y1="340" x2="74" y2="346"/>
+    <line x1="140" y1="340" x2="134" y2="346"/>
+    <line x1="200" y1="340" x2="194" y2="346"/>
+    <line x1="260" y1="340" x2="254" y2="346"/>
+    <line x1="320" y1="340" x2="314" y2="346"/>
+    <line x1="380" y1="340" x2="374" y2="346"/>
+  </g>
+
+  <!-- Foreground spilled grain -->
+  <g fill="#b8851a">
+    <ellipse cx="40"  cy="378" rx="4" ry="2.2" transform="rotate(15 40 378)"/>
+    <ellipse cx="60"  cy="388" rx="3" ry="1.8" transform="rotate(-12 60 388)"/>
+    <ellipse cx="280" cy="378" rx="4" ry="2.2" transform="rotate(-18 280 378)"/>
+    <ellipse cx="305" cy="388" rx="3" ry="1.8" transform="rotate(22 305 388)"/>
+    <ellipse cx="330" cy="395" rx="3" ry="1.6" transform="rotate(-30 330 395)"/>
+    <ellipse cx="365" cy="380" rx="2.5" ry="1.5" transform="rotate(40 365 380)"/>
+  </g>
+
+  <!-- Horizon line / distant tree -->
+  <line x1="0" y1="280" x2="400" y2="280" stroke="#3d8c47" stroke-width="1" opacity="0.4"/>
+  <g fill="#3d8c47" opacity="0.5">
+    <circle cx="260" cy="278" r="6"/>
+    <circle cx="248" cy="275" r="5"/>
+    <circle cx="270" cy="276" r="4"/>
+  </g>
+</svg>

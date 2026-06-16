@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages.css';
+---
+<Base
+  title="Admin Login — Jalaram Trading"
+  description="Admin login for Jalaram Trading."
+  pageClass="admin"
+>
+  <section class="admin">
+    <div class="admin-card">
+      <div class="admin-card__brand">
+        <a href="/" class="brand" style="font-size: 1.1rem;">
+          <span class="brand__mark" aria-hidden="true">🌾</span>
+          <span class="brand__name">Jalaram<em>&nbsp;Admin</em></span>
+        </a>
+      </div>
+      <h1>Sign in</h1>
+      <p class="lead">Use your admin credentials to continue.</p>
+
+      <form id="adminLogin" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="admin@jalaramtrading.com" autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required placeholder="••••••••" autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Sign in</button>
+        <p id="loginMsg" style="margin-top: 14px; font-size: 0.85rem; color: var(--terra-700); display: none;"></p>
+      </form>
+
+      <div class="admin-note">
+        <strong>Static demo:</strong> this build is a marketing site only. Authentication and
+        the admin backend are not wired in this version. See the dashboard for a preview of the
+        admin UI with sample data.
+        <div style="margin-top: 12px;">
+          <a href="/admin/dashboard/" class="btn btn-ghost" style="padding: 4px 0;">→ View dashboard demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('adminLogin');
+    const msg = document.getElementById('loginMsg');
+    if (form && msg) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        msg.style.display = 'block';
+        msg.textContent = 'Authentication is disabled in the static demo. Visit the dashboard to preview the admin UI.';
+      });
+    }
+  </script>
+</Base>

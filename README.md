@@ -1,7 +1,11 @@
-# Jalaram Trading — Website
+# Jalaram Trading Co. — Website
 
 A static, fast, light-mode marketing site for **Jalaram Trading Co.**, a wholesale rice and
-wheat supplier based in APMC Market Yard, Rajkot, Gujarat.
+wheat trading desk operating from **Shop 73, APMC Market Yard, Anjar, Kutch, Gujarat**.
+
+The site positions Jalaram Trading Co. as a **pure grain trader**: we buy in truckload
+quantities at the APMC yard, grade lots on intake, and dispatch to retailers, flour mills,
+food processors and exporters across India. We do not mill, polish, or repackage.
 
 This is a complete rebuild of the previous Express + SQLite + admin-JWT stack as a
 **pure-static Astro site**. No backend is required to run it.
@@ -17,15 +21,15 @@ This is a complete rebuild of the previous Express + SQLite + admin-JWT stack as
 
 ## Pages
 
-| Path                | Description                                          |
-| ------------------- | ---------------------------------------------------- |
-| `/`                 | Home — hero, marquee, about, products, stats, why-us, testimonials, contact, CTA |
-| `/about/`           | Company story, values, journey timeline              |
-| `/products/`        | Full catalogue: wheat, basmati, non-basmati           |
-| `/quality/`         | 6-step quality process, certifications, lab equipment |
-| `/contact/`         | Office, phone, email, and quote request form         |
-| `/admin/`           | Admin login UI (static demo)                         |
-| `/admin/dashboard/` | Admin dashboard preview with sample data             |
+| Path                       | Description                                                  |
+| -------------------------- | ------------------------------------------------------------ |
+| `/`                        | Home — hero, marquee, how-we-trade, daily rate sheet, about, what we trade, stats, sourcing/selling regions, why-us, contact, CTA |
+| `/about/`                  | Company story, values, journey timeline                      |
+| `/products/`               | Full catalogue: wheat, basmati, non-basmati + APMC-licence map |
+| `/quality-assurance/`      | 6-step trader QA process, certifications, lab & equipment    |
+| `/contact/`                | Office, phone, email, and quote request form                 |
+| `/admin/`                  | Admin login UI (static demo)                                 |
+| `/admin/dashboard/`        | Admin dashboard preview with sample data                     |
 
 ## Design system
 
@@ -34,6 +38,8 @@ This is a complete rebuild of the previous Express + SQLite + admin-JWT stack as
   gold accent (`#d4a017`) and a touch of terracotta.
 - Typography: Playfair Display for display, Inter for body.
 - Spacing/radii/motion exposed as CSS custom properties in `src/styles/global.css`.
+- Illustrations are hand-drawn SVGs (no AI-generated imagery): the home hero shows an
+  APMC shopfront with a rate board, a truck at the gate and stacked grain bags.
 
 ## Local development
 
@@ -80,7 +86,7 @@ src/
     index.astro      # Home
     about.astro
     products.astro
-    quality.astro
+    quality-assurance.astro
     contact.astro
     admin/
       index.astro    # Login UI
@@ -88,7 +94,7 @@ src/
   styles/
     global.css       # Reset, layout, nav, footer, forms, buttons
     home.css         # Home page sections (hero, products, stats, etc.)
-    pages.css        # Subpage + admin styles
+    pages.css        # Subpage + admin styles + rate sheet / regions
 public/
   favicon.svg
 ```
@@ -96,4 +102,3 @@ public/
 ## License
 
 © Jalaram Trading Co. All rights reserved.
-# jalaram-trading-website

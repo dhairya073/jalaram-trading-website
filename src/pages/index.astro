@@ -1,0 +1,502 @@
+---
+import Base from '../layouts/Base.astro';
+import Illustration from '../components/Illustration.astro';
+import '../styles/home.css';
+
+const products = [
+  {
+    id: 'wheat',
+    cls: 'product--wheat',
+    tag: 'Wheat',
+    title: 'Premium Wheat',
+    body: 'High-grade Sharbati and Lokwan wheat — clean, plump, and consistent. Ideal for roller flour mills, bakeries, and chakki atta processors.',
+    specs: ['Sharbati & Lokwan', 'Moisture ≤12%', 'Purity 98%+', 'Sortex cleaned'],
+    art: '🌾',
+  },
+  {
+    id: 'basmati',
+    cls: 'product--basmati',
+    tag: 'Rice',
+    title: 'Basmati Rice',
+    body: 'Long-grain aromatic Basmati in 1121, 1509, and Traditional varieties. Aged, double-polished, and export-graded.',
+    specs: ['1121 / 1509 / Traditional', 'Grain 7.5 mm+', 'Aged 12–24 months', 'Export grade'],
+    art: '🍚',
+  },
+  {
+    id: 'non-basmati',
+    cls: 'product--nonbas',
+    tag: 'Rice',
+    title: 'Non-Basmati Rice',
+    body: 'Sona Masoori, Ponni, IR-64, and Parboiled rice in bulk. Clean, uniform, and ready for retail packing or food-service lines.',
+    specs: ['Sona Masoori / Ponni / IR-64', 'Broken ≤5%', 'Sortex cleaned', 'Custom packing'],
+    art: '🌿',
+  },
+];
+
+const features = [
+  { icon: '🤝', title: 'Direct mandi sourcing',  body: 'We buy rice and wheat direct from farmers and licensed commission agents across the wheat belt of MP, the basmati belt of Punjab and Haryana, and the local Gujarat mandis.' },
+  { icon: '📏', title: 'Intake grading',         body: 'Every lot is visually graded, moisture-tested and lab-checked for foreign matter and broken % on arrival. A 1 kg reference sample is sealed and retained for 90 days.' },
+  { icon: '📦', title: 'Truckload & contract',   body: 'From a single 5 MT lot to a 1,000 MT contract. Call-off orders and custom packing — we work the way your business works.' },
+  { icon: '🚚', title: 'Pan-India dispatch',     body: 'Road and rail freight to 15+ states. Most orders ship in 48–72 hours from order confirmation, with printed weight slips for every consignment.' },
+  { icon: '💬', title: 'Transparent communication',body: 'Daily mandi updates broadcast every morning on WhatsApp to active buyers. No quote revision games, no surprise deductions.' },
+  { icon: '🤝', title: 'Long-term partnerships', body: 'Most of our buyers have stayed with us for over a decade. We grow when our farmers and buyers grow — that is the only model that works in grain trade.' },
+];
+---
+<Base
+  title="Jalaram Trading Co. — Wholesale Rice & Wheat Traders, APMC Anjar"
+  description="Wholesale rice and wheat traders at APMC Anjar, Kutch, Gujarat. Source lots from Punjab, Haryana, MP, Maharashtra and Gujarat. Multi-state dispatch, APMC-registered."
+>
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="hero__pill">
+          <span class="hero__pill-dot" aria-hidden="true"></span>
+          APMC Anjar · FSSAI licensed · Wholesale only
+        </span>
+        <h1>
+          Grain in bulk,<br/>
+          <em>sourced right, moved fast.</em>
+        </h1>
+        <p class="lead">
+          We buy, grade, and dispatch rice and wheat in truckload quantities — from the
+          mandis of Punjab, Haryana, MP, Maharashtra and Gujarat to retailers, millers,
+          processors and exporters across India.
+        </p>
+        <div class="hero__cta">
+          <a href="/products/" class="btn btn-primary">
+            See what we trade
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="/contact/" class="btn btn-outline">Get in touch</a>
+        </div>
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <div class="num">28+</div>
+            <span class="lbl">Years trading</span>
+          </div>
+          <div class="hero__meta-item">
+            <div class="num">50,000</div>
+            <span class="lbl">MT / year moved</span>
+          </div>
+          <div class="hero__meta-item">
+            <div class="num">7</div>
+            <span class="lbl">APMC yards</span>
+          </div>
+          <div class="hero__meta-item">
+            <div class="num">600+</div>
+            <span class="lbl">Active buyers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <Illustration />
+        <div class="hero__sticker">
+          <div class="hero__sticker-badge">⚖</div>
+          <div class="hero__sticker-text">
+            <strong>Today's lot: open</strong>
+            <span>Sharbati wheat · 32 MT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee" aria-label="What we trade">
+    <div class="marquee__track">
+      <span>🌾 Sharbati Wheat</span><span class="sep">·</span>
+      <span>🌾 Lokwan Wheat</span><span class="sep">·</span>
+      <span>🌾 HD-2967 Wheat</span><span class="sep">·</span>
+      <span>🍚 1121 Basmati</span><span class="sep">·</span>
+      <span>🍚 1509 Basmati</span><span class="sep">·</span>
+      <span>🍚 Sona Masoori</span><span class="sep">·</span>
+      <span>🍚 IR-64 Rice</span><span class="sep">·</span>
+      <span>🍚 Parboiled Rice</span><span class="sep">·</span>
+      <span>🌾 Sharbati Wheat</span><span class="sep">·</span>
+      <span>🌾 Lokwan Wheat</span><span class="sep">·</span>
+      <span>🌾 HD-2967 Wheat</span><span class="sep">·</span>
+      <span>🍚 1121 Basmati</span><span class="sep">·</span>
+      <span>🍚 1509 Basmati</span><span class="sep">·</span>
+      <span>🍚 Sona Masoori</span><span class="sep">·</span>
+      <span>🍚 IR-64 Rice</span><span class="sep">·</span>
+      <span>🍚 Parboiled Rice</span><span class="sep">·</span>
+    </div>
+  </div>
+
+  <!-- ========== HOW WE TRADE ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How we trade</span>
+        <h2>From mandi to your warehouse — <span class="accent">three steps</span>.</h2>
+        <p class="lead">
+          A trader earns on every lot. The same way we have for decades: buy from a farmer we
+          trust, grade it properly, and move it to a buyer who'll pay for that grade.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature reveal" data-delay="1">
+          <div class="feature__icon" aria-hidden="true">🤝</div>
+          <h3>1. Source from the mandi</h3>
+          <p>We buy direct from farmers and licensed commission agents in the wheat belt of MP, the basmati belt of Punjab and Haryana, and the local Gujarat mandis. Cash on weighbridge, settled fast.</p>
+        </div>
+        <div class="feature reveal" data-delay="2">
+          <div class="feature__icon" aria-hidden="true">📏</div>
+          <h3>2. Grade, sample, retain</h3>
+          <p>Each lot is visually graded, moisture-tested, and lab-checked for foreign matter and broken %. A 1 kg reference sample is sealed and retained for 90 days on every consignment.</p>
+        </div>
+        <div class="feature reveal" data-delay="3">
+          <div class="feature__icon" aria-hidden="true">🚚</div>
+          <h3>3. Dispatch to your gate</h3>
+          <p>Loads go out on sanitised trucks and rail wagons, weighed on a certified electronic bridge, with printed weight slips. Most orders ship in 48–72 hours from order confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container about__grid">
+      <div class="about__visual reveal" data-delay="1">
+        <svg viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3e3b3"/>
+              <stop offset="1" stop-color="#d8b76a"/>
+            </linearGradient>
+          </defs>
+          <!-- Stacked PP / jute bags -->
+          <g stroke="#a8740f" stroke-width="1.2">
+            <!-- bottom row -->
+            <rect x="40"  y="300" width="80" height="60" rx="6" fill="url(#bag)"/>
+            <rect x="125" y="300" width="80" height="60" rx="6" fill="url(#bag)"/>
+            <rect x="210" y="300" width="80" height="60" rx="6" fill="url(#bag)"/>
+            <!-- middle row -->
+            <rect x="80"  y="240" width="80" height="60" rx="6" fill="url(#bag)"/>
+            <rect x="165" y="240" width="80" height="60" rx="6" fill="url(#bag)"/>
+            <!-- top row -->
+            <rect x="125" y="180" width="80" height="60" rx="6" fill="url(#bag)"/>
+          </g>
+          <!-- top bag stitch lines -->
+          <g stroke="#a8740f" stroke-width="0.8" fill="none" opacity="0.7">
+            <path d="M50 308 H110"/><path d="M135 308 H195"/><path d="M220 308 H280"/>
+            <path d="M90 248 H150"/><path d="M175 248 H235"/>
+            <path d="M135 188 H195"/>
+          </g>
+          <!-- bag label on top bag -->
+          <rect x="135" y="195" width="60" height="30" fill="#fff" stroke="#16331b" stroke-width="0.8" rx="2"/>
+          <text x="165" y="208" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="9" font-weight="700" fill="#16331b">JALARAM</text>
+          <text x="165" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" fill="#225a2c">50 KG · SHARBATI</text>
+
+          <!-- Weighing scale to the right -->
+          <g>
+            <rect x="40" y="370" width="240" height="6" fill="#3a3a36"/>
+            <rect x="50" y="376" width="20" height="20" fill="#3a3a36"/>
+            <rect x="250" y="376" width="20" height="20" fill="#3a3a36"/>
+            <!-- scale platform + dial -->
+            <line x1="160" y1="370" x2="160" y2="320" stroke="#3a3a36" stroke-width="1.5"/>
+            <rect x="140" y="320" width="40" height="20" fill="#16331b" stroke="#0e2415" rx="2"/>
+            <circle cx="160" cy="330" r="6" fill="#faf6ef" stroke="#d4a017" stroke-width="1"/>
+            <text x="160" y="333" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" font-weight="700" fill="#16331b">50</text>
+          </g>
+        </svg>
+        <div class="about__chip about__chip--top">
+          <div class="num">50K</div>
+          <div class="lbl">MT / year</div>
+        </div>
+        <div class="about__chip about__chip--bottom">
+          <div class="num" style="color: var(--gold-700);">APMC</div>
+          <div class="lbl">Anjar, Kutch</div>
+        </div>
+      </div>
+
+      <div class="reveal" data-delay="2">
+        <span class="eyebrow">About us</span>
+        <h2>A grain-trading desk at APMC Anjar — <span class="accent">scaled with care</span>.</h2>
+        <span class="divider"></span>
+        <p style="margin-bottom: 16px;">
+          Jalaram Trading Co. is a wholesale grain trader operating from Shop 73 at the APMC
+          Market Yard in Anjar, Kutch. We buy rice and wheat in truckload quantities from
+          farmers and mandis across India, then supply retailers, flour mills, food processors
+          and exporters across the country.
+        </p>
+        <p style="margin-bottom: 8px;">
+          We don't mill, polish, or repackage. What we do is simpler and harder: we pick the
+          right lot at the right mandi, grade it on the way in, and dispatch it on time.
+        </p>
+
+        <div class="about__values">
+          <div class="value">
+            <div class="value__icon">🤝</div>
+            <div>
+              <h4>Cash on the weighbridge</h4>
+              <p>Farmers get paid within 48 hours, on the bridge, in full.</p>
+            </div>
+          </div>
+          <div class="value">
+            <div class="value__icon">📋</div>
+            <div>
+              <h4>Transparent communication</h4>
+              <p>Daily mandi updates on WhatsApp. No hidden charges.</p>
+            </div>
+          </div>
+          <div class="value">
+            <div class="value__icon">🛣️</div>
+            <div>
+              <h4>Dispatch in 48–72 hours</h4>
+              <p>From order-confirm to loaded truck, on most orders.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="/about/" class="btn btn-primary">Read our story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT WE TRADE ========== -->
+  <section class="section section--tint" id="products">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What we trade</span>
+        <h2>Rice &amp; wheat, <span class="accent">in bulk</span>.</h2>
+        <p class="lead">
+          Two commodities, six varieties, one trusted trader. We pick lots, set specs with
+          the buyer, and deliver to the warehouse.
+        </p>
+      </div>
+
+      <div class="products__grid">
+        {products.map((p, i) => (
+          <article class={`product ${p.cls} reveal`} data-delay={i + 1}>
+            <div class="product__art" aria-hidden="true">{p.art}</div>
+            <span class="product__tag">{p.tag}</span>
+            <h3>{p.title}</h3>
+            <p>{p.body}</p>
+            <div class="product__specs">
+              {p.specs.map((s) => <span>{s}</span>)}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div class="text-center" style="margin-top: 40px;">
+        <a href="/products/" class="btn btn-outline">See full catalogue</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS ========== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat reveal" data-delay="1">
+          <div class="stat__num">28<small>+</small></div>
+          <span class="stat__lbl">Years trading</span>
+        </div>
+        <div class="stat reveal" data-delay="2">
+          <div class="stat__num">50,000<small>MT</small></div>
+          <span class="stat__lbl">Annual volume</span>
+        </div>
+        <div class="stat reveal" data-delay="3">
+          <div class="stat__num">7<small></small></div>
+          <span class="stat__lbl">APMC yards we work in</span>
+        </div>
+        <div class="stat reveal" data-delay="4">
+          <div class="stat__num">15<small>+</small></div>
+          <span class="stat__lbl">States supplied</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOURCING & SUPPLY ========== -->
+  <section class="section" id="reach">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Where we source, where we sell</span>
+        <h2>The trade routes of <span class="accent">Jalaram</span>.</h2>
+        <p class="lead">
+          We buy from the grain belts of India and supply to almost every state. The map
+          below is approximate — contact us for dispatch details to your city.
+        </p>
+      </div>
+
+      <div class="regions">
+        <div class="region reveal" data-delay="1">
+          <h3>We source from</h3>
+          <ul>
+            <li>Punjab — basmati belt</li>
+            <li>Haryana — basmati &amp; wheat</li>
+            <li>Madhya Pradesh — wheat &amp; rice</li>
+            <li>Maharashtra — paddy &amp; wheat</li>
+            <li>Gujarat — local wheat &amp; rice</li>
+          </ul>
+        </div>
+        <div class="region region--accent reveal" data-delay="2">
+          <h3>We supply to</h3>
+          <ul>
+            <li>Gujarat, Rajasthan, Maharashtra</li>
+            <li>Madhya Pradesh, Chhattisgarh</li>
+            <li>Uttar Pradesh, Bihar, Jharkhand</li>
+            <li>Tamil Nadu, Karnataka, Andhra Pradesh</li>
+            <li>Delhi-NCR, Punjab, Haryana</li>
+            <li>Export channels (via buyer freight forwarders)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why trade with us</span>
+        <h2>What you get when you <span class="accent">call Anjar</span>.</h2>
+        <p class="lead">
+          Three decades of trading the same two commodities has taught us a few things.
+          Here's what to expect when you get in touch.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        {features.map((f, i) => (
+          <div class="feature reveal" data-delay={(i % 3) + 1}>
+            <div class="feature__icon" aria-hidden="true">{f.icon}</div>
+            <h3>{f.title}</h3>
+            <p>{f.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container contact__grid">
+      <div class="reveal" data-delay="1">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Call the <span class="accent">trade desk</span>.</h2>
+        <span class="divider"></span>
+        <p class="lead">
+          Whether you need a single truckload or a contract lot every week, talk to us
+          about specs, and dispatch. We respond within one business day.
+        </p>
+
+        <div class="contact__details">
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>Office &amp; godown</h4>
+              <p>Jalaram Trading Co.<br/>Shop 73, APMC Market Yard<br/>Anjar, Kutch, Gujarat — 370 110<br/>India</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">📞</div>
+            <div>
+              <h4>Trade desk</h4>
+              <p><a href="tel:+919***010213">+91 82009 10213</a></p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@jalaramtrading.com">info@jalaramtrading.com</a><br/><a href="mailto:sales@jalaramtrading.com">sales@jalaramtrading.com</a></p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__item-icon" aria-hidden="true">🕒</div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 7:00 PM IST<br/>Sun: Closed (APMC holidays observed)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form
+        class="contact__form reveal"
+        data-delay="2"
+        action="https://formsubmit.co/info@jalaramtrading.com"
+        method="POST"
+        id="contactForm"
+      >
+        <h3>Request a quote</h3>
+        <p>Tell us commodity, variety, quantity and delivery city. We'll get back within one business day.</p>
+
+        <div class="form-success" id="formSuccess" role="status">
+          ✅ Thanks — your inquiry has been queued. We'll be in touch shortly.
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="company">Company / shop</label>
+            <input id="company" name="company" type="text" placeholder="Your business name" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+91 00000 00000" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="product">Commodity &amp; variety</label>
+          <select id="product" name="product">
+            <option value="">Select…</option>
+            <option>Wheat (Sharbati)</option>
+            <option>Wheat (Lokwan)</option>
+            <option>Wheat (HD-2967 / Durum)</option>
+            <option>Rice (Basmati 1121)</option>
+            <option>Rice (Basmati 1509)</option>
+            <option>Rice (Sona Masoori)</option>
+            <option>Rice (IR-64 / Ponni / Parboiled)</option>
+            <option>Multiple commodities</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="quantity">Approximate quantity</label>
+          <input id="quantity" name="quantity" type="text" placeholder="e.g. 25 metric tons" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements, delivery city, payment terms…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Send inquiry
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note">
+          Prefer email? Write to us at
+          <a href="mailto:info@jalaramtrading.com" style="color: var(--green-700); text-decoration: underline;">info@jalaramtrading.com</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== CTA BAND ========== -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to trade?</h2>
+      <p>Call the trade desk or send a WhatsApp message. We share mandi updates every morning with active buyers.</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="tel:+919***010213" class="btn btn-primary">Call +91 82009 10213</a>
+        <a href="/contact/" class="btn btn-outline">Send an inquiry</a>
+      </div>
+    </div>
+  </section>
+</Base>

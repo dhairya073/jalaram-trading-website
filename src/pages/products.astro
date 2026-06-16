@@ -1,0 +1,161 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/pages.css';
+
+const products = [
+  {
+    id: 'wheat',
+    cls: 'product--wheat',
+    tag: 'Wheat',
+    title: 'Wheat',
+    body: 'Sharbati, Lokwan, and HD-2967 wheat sourced from the wheat belts of MP, Gujarat and Punjab. Every lot is graded, moisture-tested and lab-checked before dispatch.',
+    specs: ['Varieties: Sharbati, Lokwan, HD-2967', 'Moisture: ≤12%', 'Purity: 98%+', 'Foreign matter: ≤1%', 'Pack: 50 kg / 100 kg / 1 MT jumbo'],
+    art: '🌾',
+    uses: ['Roller flour mills', 'Chakki atta processors', 'Bakeries &amp; biscuits', 'Export to Bangladesh &amp; Middle East'],
+  },
+  {
+    id: 'basmati',
+    cls: 'product--basmati',
+    tag: 'Basmati Rice',
+    title: 'Basmati Rice',
+    body: 'Long-grain aromatic Basmati aged 12–24 months. Sourced from the basmati belt of Punjab and Haryana, graded to export standards at our APMC-yard intake.',
+    specs: ['Varieties: 1121, 1509, Traditional', 'Grain length: 7.5 mm+', 'Aged: 12–24 months', 'Broken: ≤2%', 'Aroma: Premium'],
+    art: '🍚',
+    uses: ['Export (Middle East, EU, US)', 'Retail basmati brands', 'HORECA supply', 'Wedding &amp; festive packs'],
+  },
+  {
+    id: 'non-basmati',
+    cls: 'product--nonbas',
+    tag: 'Non-Basmati Rice',
+    title: 'Non-Basmati Rice',
+    body: 'Sona Masoori, Ponni, IR-64, and Parboiled rice in bulk. Clean, uniform, and ready for retail packing, food-service, or institutional supply.',
+    specs: ['Varieties: Sona Masoori, Ponni, IR-64, Parboiled', 'Broken: ≤5%', 'Moisture: ≤13%', 'Min. order: 5 MT', 'Custom packing available'],
+    art: '🌿',
+    uses: ['Daily-cook retail packs', 'Food service &amp; HORECA', 'Institutional supply', 'Private label'],
+  },
+];
+---
+<Base
+  title="What we trade — Rice & Wheat Catalogue | Jalaram Trading Co."
+  description="The full wholesale catalogue of Jalaram Trading Co.: Sharbati & Lokwan wheat, 1121 & 1509 Basmati, Sona Masoori, Ponni, IR-64. APMC Anjar."
+>
+  <section class="pagehero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> <span>›</span> <span>What we trade</span></div>
+      <span class="eyebrow">Our catalogue</span>
+      <h1>Premium rice &amp; <span class="accent">wheat</span>, in bulk.</h1>
+      <p>Two commodities. Six varieties. One trusted trader at APMC Anjar — graded, sample-retained, and dispatched to your warehouse.</p>
+    </div>
+  </section>
+
+  {products.map((p, idx) => (
+    <section class={`section ${idx % 2 === 1 ? 'section--tint' : ''}`} id={p.id}>
+      <div class="container about__grid">
+        <div class={`about__visual ${p.cls} reveal`} style={idx % 2 === 1 ? 'order: 2;' : ''}>
+          <div class="product__art" style="width: 78%; aspect-ratio: 1; border-radius: var(--radius-lg);">{p.art}</div>
+        </div>
+        <div class="reveal" data-delay="2" style={idx % 2 === 1 ? 'order: 1;' : ''}>
+          <span class="eyebrow">{p.tag}</span>
+          <h2>{p.title}</h2>
+          <span class="divider"></span>
+          <p style="margin-bottom: 18px;">{p.body}</p>
+
+          <h4 style="margin-bottom: 10px; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3);">Specifications</h4>
+          <ul style="display: grid; gap: 8px; margin-bottom: 22px;">
+            {p.specs.map((s) => (
+              <li style="display: flex; gap: 10px; align-items: flex-start; font-size: 0.95rem; color: var(--ink-2);">
+                <span style="color: var(--green-600); font-weight: 700; flex-shrink: 0;">✓</span>
+                <span>{s}</span>
+              </li>
+            ))}
+          </ul>
+
+          <h4 style="margin-bottom: 10px; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3);">Common uses</h4>
+          <p style="font-size: 0.95rem; color: var(--ink-3); margin-bottom: 24px;" set:html={p.uses.join(' · ')} />
+
+          <a href="/contact/" class="btn btn-primary">Request a quote</a>
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Custom orders</span>
+        <h2>Need something <span class="accent">specific</span>?</h2>
+        <p class="lead">
+          We do contract buying, fixed-price agreements, and tailored spec sheets. If you
+          need a specific moisture, broken %, or a private-label pack, talk to us.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature reveal" data-delay="1">
+          <div class="feature__icon" aria-hidden="true">📦</div>
+          <h3>Custom packing</h3>
+          <p>5 kg, 10 kg, 25 kg, 50 kg, 100 kg, 1 MT jumbo bags — printed with your brand if needed.</p>
+        </div>
+        <div class="feature reveal" data-delay="2">
+          <div class="feature__icon" aria-hidden="true">📝</div>
+          <h3>Tailored specs</h3>
+          <p>Need a specific moisture, broken %, or ageing window? We'll source a lot to match your spec sheet.</p>
+        </div>
+        <div class="feature reveal" data-delay="3">
+          <div class="feature__icon" aria-hidden="true">🤝</div>
+          <h3>Contract buying</h3>
+          <p>Fixed-price agreements for a season, monthly contracts, or call-off orders. We work the way your business works.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Where we trade</span>
+        <h2>Licensed at <span class="accent">APMC Anjar</span> &amp; 6 other yards.</h2>
+        <p class="lead">
+          We work out of APMC Anjar in Kutch and are licensed traders at six other
+          state APMCs. Most of our buying happens in the morning auctions.
+        </p>
+      </div>
+
+      <div class="regions">
+        <div class="region reveal" data-delay="1">
+          <h3>Our home yard</h3>
+          <ul>
+            <li>Shop 73, APMC Market Yard, Anjar</li>
+            <li>Kutch, Gujarat — 370 110</li>
+            <li>Open Mon–Sat, 9 AM – 7 PM</li>
+            <li>Closed on APMC-observed holidays</li>
+          </ul>
+        </div>
+        <div class="region region--accent reveal" data-delay="2">
+          <h3>Other yards we work</h3>
+          <ul>
+            <li>APMC Rajkot (Gujarat)</li>
+            <li>APMC Gondal (Gujarat)</li>
+            <li>APMC Ahmedabad (Gujarat)</li>
+            <li>APMC Indore (Madhya Pradesh)</li>
+            <li>APMC Karnal (Haryana)</li>
+            <li>APMC Amritsar (Punjab)</li>
+            <li>+ associated commission agents across the grain belt</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Daily mandi updates on WhatsApp</h2>
+      <p>Join our trader broadcast list for live wheat and rice updates, market commentary, and dispatch news.</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="/contact/" class="btn btn-primary">Join the list</a>
+        <a href="/quality-assurance/" class="btn btn-outline">See our quality process</a>
+      </div>
+    </div>
+  </section>
+</Base>

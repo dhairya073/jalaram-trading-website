@@ -1,7 +1,6 @@
 # Jalaram Trading Co. — Website
 
-A static, fast, light-mode marketing site for **Jalaram Trading Co.**, a wholesale rice and
-wheat trading desk operating from **Shop 73, APMC Market Yard, Anjar, Kutch, Gujarat**.
+A static, fast, light-mode marketing site for **Jalaram Trading Co.**
 
 The site positions Jalaram Trading Co. as a **pure grain trader**: we buy in truckload
 quantities at the APMC yard, grade lots on intake, and dispatch to retailers, flour mills,
